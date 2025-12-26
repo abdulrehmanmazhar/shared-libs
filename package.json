@@ -1,0 +1,38 @@
+{
+  "name": "shared-libs",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "exports": {
+    "./types": {
+      "import": "./types/index.d.ts",
+      "require": "./types/index.d.ts"
+    },
+    "./taskManager": {
+      "import": "./taskManager/index.ts",
+      "require": "./taskManager/index.ts"
+    },
+    "./dir-traverser": {
+      "import": "./recursiveTraverser/index.ts",
+      "require": "./recursiveTraverser/index.ts"
+    },
+    "./filetype-detector": {
+      "import": "./fileTypeDetector/index.ts",
+      "require": "./fileTypeDetector/index.ts"
+    },
+    "./changes-detector": {
+      "import": "./detectChanges/index.ts",
+      "require": "./detectChanges/index.ts"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sentia-electron-backend": "^1.0.0"
+  }
+}
